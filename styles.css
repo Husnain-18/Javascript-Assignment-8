@@ -1,0 +1,59 @@
+/* Base page styling */
+        body {
+            background-color: #edf5ee; /* Light greenish-white background */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #212529;
+        }
+
+        /* Navbar & Footer Styling */
+        .bg-dark-blue {
+            background-color: #1e3650;
+        }
+
+        /* Card / Section Borders */
+        .custom-border {
+            border: 1px solid #b5c4b8;
+            border-radius: 4px;
+            background-color: transparent;
+        }
+
+        /* Custom Button Colors */
+        .btn-red {
+            background-color: #d83d54;
+            color: white;
+            border: none;
+            transition: opacity 0.2s;
+            font-size: 0.9rem;
+        }
+        .btn-red:hover {
+            background-color: #c0354a;
+            color: white;
+        }
+
+        .btn-clear {
+            background-color: transparent;
+            color: #495057;
+            border: 1px solid #6c757d;
+            font-size: 0.9rem;
+        }
+        .btn-clear:hover {
+            background-color: #e2e6ea;
+            color: #212529;
+        }
+
+        /* Output Box */
+        .output-box {
+            height: 60px; /* Thinner output box to match design */
+            overflow-y: auto;
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+            padding: 0 15px;
+        }
+        
+        /* Typography adjustments */
+        .section-title {
+            color: #1e3650;
+            font-weight: 500;
+            font-size: 1.5rem;
+        }
